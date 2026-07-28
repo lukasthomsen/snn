@@ -22,7 +22,7 @@
     "@simplewebauthn/server": "13.3.0",
     "@snn/config": "workspace:*",
     "@snn/db": "workspace:*",
-    "better-auth": "1.6.9",
+    "better-auth": "1.6.22",
     "drizzle-orm": "0.45.2",
     "jose": "^6.1.2",
     "resend": "^6.12.2"
